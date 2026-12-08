@@ -130,6 +130,7 @@ Let Ri = Rf = 10 KΩ
   **LT SPICE**
   **CIRCUIT and Waveform**
   
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/dbec433f-28f8-46d5-8fda-1584f0d192b7" />
 
 **RESULT:**
 Thus the Active Low pass, High pass and Band Pass Filters are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
